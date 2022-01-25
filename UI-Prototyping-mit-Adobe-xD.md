@@ -9,6 +9,8 @@ Das UI Prototyping Tool, welches wir für dieses Tutorial verwenden ist Adobe xD
 * “Lebhaft”: Schnelle und lebendige Weiterentwicklung
 * “Rollen abhängige” Freigabe Mechanismen
 * Zustandssteuerung unterschiedlicher UI-Komponenten
+* Multi-device prototyping 
+* Test auf realem Endgerät möglich
 
 
 ### Nachteile gegenüber anderen Lösungen:
@@ -17,9 +19,9 @@ Das UI Prototyping Tool, welches wir für dieses Tutorial verwenden ist Adobe xD
 * Export Einstellungen: Kein Code-Export, kein XML-Export (mehr)
 
 
-### Weitere Themen:
-* Komponenten-Metapher für einzelne UI-Elemente
-
-
 ### Alternativen: 
-* Axure, Sketch, Figma, balsamiq
+* Axure
+* Sketch
+* Figma
+* balsamiq
+* etc.
